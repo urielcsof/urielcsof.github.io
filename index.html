@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uriel Chávez — Proyectos</title>
+<meta name="description" content="Proyectos de Uriel Chávez: aplicaciones de escritorio, extensiones de Chrome y herramientas digitales para negocios, docentes y freelancers.">
+<style>
+  :root{
+    --negro:#080808; --blanco:#F8F8F8; --dorado:#D4AB56; --azul:#174B73;
+    --gris:#b8b8b8; --tarjeta:#111111; --borde:#262626;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--negro);color:var(--blanco);font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;line-height:1.6}
+  .contenedor{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{padding:72px 0 48px;border-bottom:1px solid var(--borde);background:linear-gradient(160deg,var(--negro) 55%,var(--azul) 160%)}
+  .marca{font-size:.85rem;letter-spacing:.35em;color:var(--dorado);text-transform:uppercase;margin-bottom:14px}
+  h1{font-size:2.6rem;font-weight:700;letter-spacing:.02em}
+  .lema{font-size:1.15rem;color:var(--gris);max-width:720px;margin-top:14px}
+  .lema strong{color:var(--blanco);font-weight:600}
+  .contacto{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+  .boton{display:inline-block;padding:10px 22px;border:1px solid var(--dorado);color:var(--dorado);text-decoration:none;border-radius:6px;font-weight:600;font-size:.95rem;transition:background .2s,color .2s}
+  .boton:hover{background:var(--dorado);color:var(--negro)}
+  .boton.secundario{border-color:var(--borde);color:var(--blanco)}
+  .boton.secundario:hover{background:var(--blanco);color:var(--negro)}
+  main{padding:52px 0 24px}
+  h2{font-size:1.4rem;margin-bottom:8px}
+  .intro{color:var(--gris);margin-bottom:32px;max-width:760px}
+  .rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+  .tarjeta{background:var(--tarjeta);border:1px solid var(--borde);border-radius:10px;padding:26px;display:flex;flex-direction:column}
+  .tarjeta:hover{border-color:var(--dorado)}
+  .tipo{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dorado);margin-bottom:10px}
+  .tarjeta h3{font-size:1.3rem;margin-bottom:10px}
+  .tarjeta p{color:var(--gris);font-size:.97rem;flex-grow:1}
+  .enlaces{margin-top:20px;display:flex;gap:16px;flex-wrap:wrap}
+  .enlaces a{color:var(--blanco);text-decoration:none;font-weight:600;font-size:.92rem;border-bottom:2px solid var(--dorado);padding-bottom:2px}
+  .enlaces a:hover{color:var(--dorado)}
+  footer{border-top:1px solid var(--borde);padding:34px 0 48px;color:var(--gris);font-size:.92rem}
+  footer a{color:var(--dorado);text-decoration:none}
+  @media(max-width:640px){h1{font-size:2rem}header{padding:48px 0 36px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="contenedor">
+    <div class="marca">Uriel Chávez</div>
+    <h1>Tu negocio no necesita más trabajo.<br>Necesita mejores sistemas.</h1>
+    <p class="lema">Soy <strong>Uriel Chávez</strong>, especialista en capacitación y consultoría en transformación organizacional y digital. Desarrollo aplicaciones de escritorio, extensiones de Chrome y herramientas web a medida para negocios, docentes y freelancers. Estos son mis proyectos.</p>
+    <div class="contacto">
+      <a class="boton" href="https://wa.me/529987377601">WhatsApp</a>
+      <a class="boton secundario" href="mailto:urielcsof@gmail.com">urielcsof@gmail.com</a>
+      <a class="boton secundario" href="https://github.com/urielcsof">GitHub</a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="contenedor">
+    <h2>Proyectos</h2>
+    <p class="intro">Herramientas construidas para resolver tareas concretas: auditar exámenes, cotizar servicios, controlar finanzas, planificar contenido y formar docentes con método.</p>
+    <div class="rejilla">
+
+      <article class="tarjeta">
+        <div class="tipo">Aplicación de escritorio · Windows</div>
+        <h3>ExamenJusto</h3>
+        <p>Audita reactivos de examen de opción múltiple antes de aplicarlos: detecta doble negación, «todas las anteriores», distractores implausibles, pistas en la redacción y desbalance de claves, propone correcciones y marca los reactivos que discriminan mal después de la aplicación. Todo local, con base de datos y registros en la computadora.</p>
+        <div class="enlaces">
+          <a href="https://github.com/urielcsof/ExamenJusto">Ver proyecto</a>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <div class="tipo">Extensión de Chrome · Publicada</div>
+        <h3>TarifaPro</h3>
+        <p>Calculadora y cotizador para freelancers: calcula tu tarifa por hora y genera cotizaciones en pesos, dólares y euros con PDF e historial de clientes, directo desde el navegador.</p>
+        <div class="enlaces">
+          <a href="https://chromewebstore.google.com/detail/kddmkklfaoanjcfpmaoiehohiiofcdmc">Instalar en Chrome</a>
+          <a href="https://github.com/urielcsof/Calculadora-de-tarifas">Repositorio</a>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <div class="tipo">Extensión de Chrome · Publicada</div>
+        <h3>Pulso Productivo</h3>
+        <p>Control de tareas, tiempo y alertas en el navegador, con reporte en PDF. Funciona 100 % local, sin recopilar tus datos.</p>
+        <div class="enlaces">
+          <a href="https://github.com/urielcsof/Pulso-productividad">Ver proyecto</a>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <div class="tipo">Aplicación web · Finanzas</div>
+        <h3>Caudal</h3>
+        <p>Control financiero para emprendedores: registro de movimientos, razones financieras, simulador y exportación a PDF y Excel, simple de llevar e indispensable para tu emprendimiento.</p>
+        <div class="enlaces">
+          <a href="https://github.com/urielcsof/CONTROL-FINANCIERO">Ver proyecto</a>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <div class="tipo">Aplicación de escritorio</div>
+        <h3>Brújula CM</h3>
+        <p>Planificador para community managers: organiza el contenido, visualiza reportes y exporta a PDF y Excel.</p>
+        <div class="enlaces">
+          <a href="https://github.com/urielcsof/BrujulaCM">Ver proyecto</a>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <div class="tipo">Aplicación web · Docencia</div>
+        <h3>SIAC</h3>
+        <p>Herramientas para el desarrollo docente: asignación de profesores, planes curriculares y evaluación docente por licenciatura.</p>
+        <div class="enlaces">
+          <a href="https://github.com/urielcsof/desarrollo-docente">Ver proyecto</a>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <div class="tipo">Aplicación web · Audio</div>
+        <h3>TTS Voice Studio</h3>
+        <p>Herramienta para la creación de voces publicitarias con síntesis de voz, para anuncios y contenido.</p>
+        <div class="enlaces">
+          <a href="https://github.com/urielcsof/AXOMENSAJES">Ver proyecto</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="contenedor">
+    <p>Uriel Chávez · Cancún, México · En línea para México, Latinoamérica, Estados Unidos, Canadá y España.<br>
+    WhatsApp <a href="https://wa.me/529987377601">+52 998 737 7601</a> (lunes a viernes, 9:00 a 17:00) · <a href="mailto:urielcsof@gmail.com">urielcsof@gmail.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
