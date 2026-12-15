@@ -46,6 +46,14 @@
   .nivel p{color:var(--gris);font-size:.97rem}
   .precio{color:var(--dorado);font-size:1.35rem;font-weight:700;margin:16px 0 4px}
   .precio small{color:var(--gris);font-size:.85rem;font-weight:400}
+  .proceso{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-bottom:56px}
+  .via{background:var(--tarjeta);border:1px solid var(--borde);border-radius:10px;padding:28px}
+  .via h3{font-size:1.2rem;margin-bottom:18px;color:var(--dorado)}
+  .pasos{list-style:none;counter-reset:paso}
+  .pasos li{counter-increment:paso;position:relative;padding:0 0 18px 46px;color:var(--gris);font-size:.96rem}
+  .pasos li::before{content:counter(paso);position:absolute;left:0;top:0;width:30px;height:30px;border:1px solid var(--dorado);border-radius:50%;color:var(--dorado);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem}
+  .pasos li:not(:last-child)::after{content:"";position:absolute;left:15px;top:34px;bottom:2px;width:1px;background:var(--borde)}
+  .pasos strong{color:var(--blanco);display:block}
   .cierre{border:1px solid var(--dorado);border-radius:10px;padding:36px;text-align:center;margin:56px 0 24px}
   .cierre h2{margin-bottom:12px}
   .cierre p{color:var(--gris);max-width:640px;margin:0 auto 24px}
@@ -86,19 +94,48 @@
         <div class="tipo">Taller de entrada · 2 horas</div>
         <h3>IA en tu semana de trabajo</h3>
         <p>Tu equipo sale usando IA en sus tareas reales de ventas y operación, con criterio para verificar lo que la IA entrega.</p>
-        <div class="precio">desde $4,900 <small>MXN por grupo</small></div>
       </article>
       <article class="nivel destacado">
         <div class="tipo">Curso principal · 4 sesiones</div>
         <h3>IA Aplicada con Método</h3>
         <p>Formación completa para equipos que venden: tarea, criterio y verificación en cada proceso. Grupo cerrado, con garantía de la primera sesión.</p>
-        <div class="precio">desde $19,900 <small>MXN por grupo</small></div>
       </article>
       <article class="nivel">
         <div class="tipo">Consultoría y desarrollo premium</div>
         <h3>Transformación digital e IA</h3>
         <p>Automatización, agentes y desarrollo a medida para empresas que van en serio. Solo clientes selectos, por cotización.</p>
-        <div class="precio">Por cotización</div>
+      </article>
+    </div>
+
+    <h2>Así se trabaja conmigo</h2>
+    <p class="intro">Tres vías, un mismo método: diagnóstico primero, criterio siempre, resultados verificables.</p>
+    <div class="proceso">
+      <article class="via">
+        <h3>Capacitación</h3>
+        <ol class="pasos">
+          <li><strong>Diagnóstico del equipo</strong>Qué hacen hoy, dónde se atoran y qué tareas reales van a trabajar con IA.</li>
+          <li><strong>Sesiones con método</strong>Tarea, criterio y verificación en cada proceso de ventas y operación.</li>
+          <li><strong>Práctica en su trabajo real</strong>Nada de demos: cada quien aplica en sus casos, con revisión en vivo.</li>
+          <li><strong>Cierre con evidencia</strong>Qué cambió, qué sigue y cómo se mide.</li>
+        </ol>
+      </article>
+      <article class="via">
+        <h3>Consultoría</h3>
+        <ol class="pasos">
+          <li><strong>Diagnóstico del negocio</strong>Procesos, costos y fugas: dónde se va el dinero y dónde la IA sí aporta.</li>
+          <li><strong>Plan con prioridades</strong>Qué se automatiza, qué se capacita y qué no se toca. Con orden y responsables.</li>
+          <li><strong>Implementación acompañada</strong>Se ejecuta por etapas, midiendo cada cambio antes de seguir.</li>
+          <li><strong>Entrega y control</strong>Indicadores claros para que el dueño vea el resultado sin depender de mí.</li>
+        </ol>
+      </article>
+      <article class="via">
+        <h3>Desarrollo · Solo proyectos calificados</h3>
+        <ol class="pasos">
+          <li><strong>Calificación del proyecto</strong>Cliente, problema, alcance y presupuesto. Si no califica, no se desarrolla.</li>
+          <li><strong>Propuesta cerrada</strong>Alcance, tiempos y precio por cotización, sin sorpresas.</li>
+          <li><strong>Construcción por etapas</strong>Avances verificables, no promesas al final.</li>
+          <li><strong>Entrega y capacitación</strong>El equipo queda operando la herramienta, no dependiendo del desarrollador.</li>
+        </ol>
       </article>
     </div>
 
